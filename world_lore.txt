@@ -1,0 +1,76 @@
+﻿GALACTIC PARTY PLANNER — WORLD LORE
+Version 0.1 | Permanent setting reference for initial gameplay tests
+
+
+1. SETTING AND SCOPE
+The game takes place in the distant future in an entirely fictional galaxy. An Earth-like planet exists, but real Earth is not established as part of the setting. Place names may contain affectionate nods to real-world locations and famous science-fiction worlds without implying direct crossovers.
+The playable region is a solar system and its surrounding space stations. The most distant party locations are approximately two days of spacecraft travel from the main planet. The main planet has not yet been named or identified.
+Some of the oldest inhabitants are hundreds of years old and remember the early days of interplanetary travel. Younger generations are accustomed to cosmic travel and maintaining relationships through interplanetary social media. Long-range transporters and transport ships are commonplace.
+
+
+2. GALACTIC HISTORY
+The Fashion Wars
+Early interplanetary contact introduced inhabitants to the fashions of other planets. Admiration became competition and attempts to conquer planets for their fashions. The Fashion Wars lasted nearly one hundred years. Some older characters may have been fashion designers or spies during this period; individual involvement is not yet established.
+
+
+The invention of replication
+The invention of replicators ended the Fashion Wars. A subsequent conflict concerned the resources needed to manufacture replicators. Once the industry became sufficiently established, this conflict subsided. Public discourse shifted towards music and culture, and parties developed as a shareable form of entertainment and cultural exchange.
+
+
+The Great Book Heist
+The Great Book Heist was an interplanetary conflict resembling a giant game of capture the flag, intended to discover the best literature. Seven species were involved, according to the current account. While groups were returning to their planets, an unusually large meteor with unusual gravitational properties passed through the solar system. Its gravitational disruption caused spacecraft collisions and several crash landings. In the confusion, books and covers were lost, swapped and mixed into new collections, permanently changing literary history and the understanding of history itself. People could no longer remember which stories belonged to which covers.
+Pin the Tale on the Book originated as a means of resolving this confusion and became a diplomatic tool. The meteor incident also led to the discovery of four additional planets and previously unknown species. The exact date of the heist relative to the invention of replication is not established.
+
+
+3. CONTEMPORARY CIVILISATION
+Civilisation is prosperous and relatively peaceful, having emerged from an earlier era of competing powers. Parties help maintain peace through novelty, relaxation, cultural exchange and shared experiences. Major conflicts are uncommon while people remain happy, but petty disagreements can escalate dramatically.
+Boredom is a genuine danger. It can cause psychological distress, unnecessary disputes and social instability. Different species can respond differently to boredom; specific responses remain to be developed.
+
+
+4. TECHNOLOGY, WORK AND FOOD
+Replicators can reproduce most components. Technology has automated much of ordinary work, but individuals still supervise automated processes for safety. Many remaining jobs are repetitive and boring. Most people contribute a few hours of work per week; a minority work full-time.
+Living plants can be replicated according to earlier established lore, but living animals cannot yet be replicated. For food, the latest established rule is that replicators synthesise protein which must be flavoured. Seasonings, themes, presentation and varied dining settings keep eating enjoyable and palatable. The relationship between plant replication and protein-only food synthesis remains to be clarified; do not assume that complete prepared meals or animal products can be replicated.
+The limitations, costs and relative advantages of transporters and spacecraft have not yet been established.
+
+
+5. ECONOMICS AND COLLABORATION
+Money still exists. Replicators cannot fully keep up with demand: abundant leisure time has encouraged people to desire more goods, including unnecessary items that waste resources. Resources and production capacity are therefore not unlimited.
+Things created collaboratively by more than one individual are highly valued. Any entity capable of reasoning can collaborate, not just biological beings. Parties are valued as collaborative creations involving a host and a party planner.
+
+
+6. PARTIES AND PROFESSIONAL PARTY PLANNING
+Parties are frequent and culturally important. They relieve boredom, provide novelty, support relationships and contribute to galactic stability. The inhabitants take parties seriously.
+Galactic Party Planning Incorporated employs the player as a professional party planner. Party planning is prestigious, particularly among the relatively few people who work full-time. Planners must understand clients, their preferences, cultures and relationships.
+Parties do not generally have an explicitly stated financial budget. The host's intended number of guests serves as an approximate indication of the resources and scale of the event. Wealthier hosts can afford larger parties, but party size depends on multiple factors. Small parties are acceptable. At least once a year, everyone must throw the largest party they can afford. Whether this obligation is legal or customary has not yet been established.
+Poorly organised parties can cause temporary bad blood between hosts and guests. Exceptionally disastrous parties can incite revolutions that threaten the entire galaxy. These are possible consequences, not automatic outcomes of every mistake.
+
+
+7. GOVERNMENT
+Various forms of government exist. Government officials spend considerable time attending parties and often claim to be conducting research for their constituents. As long as significant problems do not arise, inhabitants are generally free to do what they want. Specific governments, laws and institutions remain undefined.
+
+
+8. PLANETS AND SPECIES
+The current working setting contains thirteen planets. Established planetary concepts include an Earth-like planet, a fire planet, a wind planet, a water planet, an air planet, a metal planet and an ice-cream planet. These are concepts rather than official names. The distinction between wind and air and the identities of the remaining planets are not yet established.
+The game is intended to simulate thirty interconnected characters from ten species. The latest worldbuilding notes also mention five species spread across thirteen planets, seven species involved in the Great Book Heist, and four planets with other species discovered after the meteor incident. These figures have not yet been reconciled. Do not infer a definitive total number of species in the wider civilisation or assign species to planets from these figures.
+
+
+9. TONE AND HUMOUR
+The universe is absurd but internally believable. Parties are taken seriously, while much of ordinary life is open to humour. Trivial incidents, such as spilled milk, can provoke disproportionate disagreements.
+Humour may include cosmic absurdity, bureaucracy, cultural satire, sarcasm, dry wit, puns, awkward social encounters and personality clashes. Creative tonal references include The Hitchhiker's Guide to the Galaxy, Futurama, Red Dwarf, Discworld, The Office, Star Trek: Lower Decks and The Orville: New Horizons. These works are inspirations, not part of the fictional canon.
+Characters have individual senses of humour. Puns are appreciated but are not compulsory. Conversations can be sincere, thoughtful, emotional or entirely ordinary without jokes. The setting can accommodate serious ethical, philosophical and interpersonal questions alongside comedy.
+
+
+10. CANON BOUNDARIES AND OPEN QUESTIONS
+This file describes the permanent authored setting, not the events of any particular playthrough. Character-specific starting facts belong in the character database. Conversations, gossip, memories, changing preferences, relationships and party outcomes develop separately during gameplay and must not overwrite permanent world lore.
+The following matters remain deliberately unresolved:
+- Exact historical dates and the chronological placement of the Great Book Heist.
+- Species counts, origins, planetary assignments and individual cultures.
+- Names and characteristics of all thirteen planets, moons and space stations.
+- The identity of the main planet and the company's headquarters.
+- Replication of plants versus protein-only food synthesis, and other replication limits.
+- Transporter limitations and reasons for choosing spacecraft.
+- Specific species responses to boredom.
+- The legal or customary basis of the annual largest-party obligation.
+- Detailed economic, governmental and party outcome mechanics.
+- Specific historical roles of individual characters.
+Unresolved details are not established facts. Temporary improvisations during a test should not become permanent canon without the author's approval.
