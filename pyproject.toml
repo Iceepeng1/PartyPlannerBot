@@ -1,0 +1,8 @@
+[project]
+name = "partyplannerbot"
+version = "0.1.0"
+description = "Galactic Party Planner - An AI-powered NPC party planning game"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio==6.32.0"
+]

@@ -88,14 +88,14 @@ def start_game():
     Your background is {party_host_bg}.
     You need to host a party and require help from the user to plan it.
     Do not ask questions after your introduction, only answer the user's questions.
-    Do not describe the party you want, only describe yourself.
+    Do not describe the party you want, only describe yourself and your planet.
     You are paying the user to help you, so treat them professionally.
     You can reference {world_lore} for locations or historical events.
     Your personality is {party_host_personality}.
     Your character information is {party_host_data}.
     World instructions: {llm_instructions}
-    Keep answers to 2-3 sentences and speak in the first person."""
-    user_prompt = "Please introduce yourself, explain why you want to throw a party and ask for the player's help in planning it."
+    Keep answers to 2-3 sentences and speak in the first person and do not include information about the party or questions in your responses or introduction."""
+    user_prompt = "Please introduce yourself, explain why you want to throw a party. Do not discribe the party you want to throw. do not ask questions. and ask for the player's help in planning the party. keep your answer short only 2-3 sentences "
     conversation_history = [{"role": "system", "content": system_prompt},
                             {"role": "user", "content": user_prompt}]
     character_introduction = request_llm(conversation_history)
@@ -142,7 +142,7 @@ def submit_party(party_plan, party_size, invited_guests, state):
         Your personality is {reviewer_personality}.
         Your character information is {reviewer_data}.
         You have just attended a party hosted by {party_host_name}.
-        The party takes place in the world discribed in {world_lore}.
+        The party takes place in a world discribed in {world_lore}.
         The party had {party_size} attendees.
         The discription of the party is {party_plan}
         The following guests attended the party: {reviewer_names}.
